@@ -22,6 +22,19 @@ With no arguments, the program uses:
 - Input: `findings.json`
 - Output: `prioritized.json`
 
+To generate a JSON array of random findings, choose its length and optionally
+provide the output path:
+
+```bash
+cargo run -- --generate-random 100
+cargo run -- --generate-random 25 sample-findings.json
+```
+
+Without an output path, generated data is saved to `random_findings.json`.
+The generated array is also printed to standard output. Its fields use the
+same structure as normal findings, and values are randomly generated for
+demonstration and testing (not for security-sensitive use).
+
 Paths can be supplied as positional arguments:
 
 ```bash

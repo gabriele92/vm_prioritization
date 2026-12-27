@@ -1,12 +1,13 @@
 use serde::{Deserialize, Serialize};
 use std::collections::{HashMap, HashSet};
+use std::time::{SystemTime, UNIX_EPOCH};
 use wasm_bindgen::prelude::*;
 
 fn default_crit() -> u8 {
     3
 }
 
-#[derive(Deserialize, Clone)]
+#[derive(Deserialize, Serialize, Clone)]
 struct Finding {
     cve: String,
     asset: String,
@@ -21,6 +22,46 @@ struct Finding {
     criticality: u8, // 1-5
     #[serde(default)]
     has_fix: bool,
+}
+
+struct Random(u64);
+
+impl Random {
+    fn next(&mut self) -> u64 {
+        self.0 ^= self.0 >> 12;
+        self.0 ^= self.0 << 25;
+        self.0 ^= self.0 >> 27;
+        self.0.wrapping_mul(0x2545_F491_4F6C_DD1D)
+    }
+
+    fn below(&mut self, upper_bound: u64) -> u64 {
+        self.next() % upper_bound
+    }
+}
+
+pub fn generate_random_findings(length: usize) -> Result<String, Box<dyn std::error::Error>> {
+    let seed = SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos() as u64
+        ^ u64::from(std::process::id());
+    let mut random = Random(seed);
+
+    let findings: Vec<Finding> = (0..length)
+        .map(|_| Finding {
+            cve: format!("CVE-2024-{:04}", random.below(9_999) + 1),
+            asset: format!("host-{:03}", random.below(100) + 1),
+            cvss: random.below(101) as f64 / 10.0,
+            epss: random.below(101) as f64 / 100.0,
+            kev: random.below(2) == 1,
+            exposure: if random.below(2) == 1 {
+                "internet".to_string()
+            } else {
+                "internal".to_string()
+            },
+            criticality: (random.below(5) + 1) as u8,
+            has_fix: random.below(2) == 1,
+        })
+        .collect();
+
+    Ok(serde_json::to_string(&findings)?)
 }
 
 #[derive(Serialize)]
@@ -147,4 +188,28 @@ pub fn triage(input: &str) -> Result<String, JsError> {
     });
 
     Ok(serde_json::to_string(&out)?)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{Finding, generate_random_findings};
+
+    #[test]
+    fn random_generator_returns_the_requested_number_of_valid_findings() {
+        let json = generate_random_findings(32).unwrap();
+        let findings: Vec<Finding> = serde_json::from_str(&json).unwrap();
+
+        assert_eq!(findings.len(), 32);
+        assert!(findings.iter().all(|finding| {
+            (0.0..=10.0).contains(&finding.cvss)
+                && (0.0..=1.0).contains(&finding.epss)
+                && (1..=5).contains(&finding.criticality)
+                && ["internet", "internal"].contains(&finding.exposure.as_str())
+        }));
+    }
+
+    #[test]
+    fn random_generator_supports_an_empty_array() {
+        assert_eq!(generate_random_findings(0).unwrap(), "[]");
+    }
 }
