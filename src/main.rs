@@ -2,6 +2,11 @@ mod prioritization;
 
 use std::{env, fs};
 
+fn pretty_json(json: &str) -> Result<String, serde_json::Error> {
+    let value: serde_json::Value = serde_json::from_str(json)?;
+    serde_json::to_string_pretty(&value)
+}
+
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let mut args = env::args().skip(1);
     let first_arg = args.next();
@@ -27,7 +32,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         }
 
         let result = prioritization::generate_random_findings(length)?;
-        fs::write(&output_path, &result)?;
+        fs::write(&output_path, pretty_json(&result)?)?;
         println!("{result}");
         return Ok(());
     }
@@ -46,7 +51,18 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         }
     };
 
-    fs::write(&output_path, &result)?;
+    fs::write(&output_path, pretty_json(&result)?)?;
     println!("{result}");
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::pretty_json;
+
+    #[test]
+    fn pretty_json_indents_json_arrays() {
+        let formatted = pretty_json(r#"[{"cve":"CVE-2024-0001"}]"#).unwrap();
+        assert_eq!(formatted, "[\n  {\n    \"cve\": \"CVE-2024-0001\"\n  }\n]");
+    }
 }

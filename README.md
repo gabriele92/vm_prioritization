@@ -4,8 +4,8 @@
 deduplicates vulnerability findings, correlates them by asset, calculates a
 0-100 risk score, and assigns a remediation priority.
 
-The executable reads JSON findings, writes the prioritized result to a JSON
-file, and also prints the JSON result to standard output.
+The executable reads JSON findings, writes the prioritized result as
+pretty-printed JSON to a file, and prints compact JSON to standard output.
 
 ## Build and run
 
@@ -30,10 +30,10 @@ cargo run -- --generate-random 100
 cargo run -- --generate-random 25 sample-findings.json
 ```
 
-Without an output path, generated data is saved to `random_findings.json`.
-The generated array is also printed to standard output. Its fields use the
-same structure as normal findings, and values are randomly generated for
-demonstration and testing (not for security-sensitive use).
+Without an output path, generated data is saved as pretty-printed JSON to
+`random_findings.json`. The compact generated array is also printed to standard
+output. Its fields use the same structure as normal findings, and values are
+randomly generated for demonstration and testing (not for security-sensitive use).
 
 Paths can be supplied as positional arguments:
 
@@ -47,8 +47,8 @@ For example:
 cargo run -- findings.json prioritized.json
 ```
 
-The output is compact JSON. It is written with `fs::write` and printed unchanged
-by `main`.
+The output file contains indented, pretty-printed JSON; standard output
+continues to contain compact JSON.
 
 ## Input format
 

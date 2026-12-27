@@ -46,7 +46,7 @@ pub fn generate_random_findings(length: usize) -> Result<String, Box<dyn std::er
 
     let findings: Vec<Finding> = (0..length)
         .map(|_| Finding {
-            cve: format!("CVE-2024-{:04}", random.below(9_999) + 1),
+            cve: format!("CVE-2026-{:04}", random.below(9_999) + 1),
             asset: format!("host-{:03}", random.below(100) + 1),
             cvss: random.below(101) as f64 / 10.0,
             epss: random.below(101) as f64 / 100.0,
