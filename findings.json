@@ -1,0 +1,42 @@
+[
+  {
+    "cve": "CVE-2024-0001",
+    "asset": "api-gateway-01",
+    "cvss": 1.8,
+    "epss": 0.87,
+    "kev": false,
+    "exposure": "internet",
+    "criticality": 5,
+    "has_fix": true
+  },
+  {
+    "cve": "CVE-2024-0002",
+    "asset": "employee-laptop-12",
+    "cvss": 7.5,
+    "epss": 0.42,
+    "kev": false,
+    "exposure": "internal",
+    "criticality": 3,
+    "has_fix": true
+  },
+  {
+    "cve": "CVE-2024-1777",
+    "asset": "api-gateway-02",
+    "cvss": 2.9,
+    "epss": 0.71,
+    "kev": false,
+    "exposure": "internet",
+    "criticality": 5,
+    "has_fix": false
+  },
+  {
+    "cve": "CVE-2024-0003",
+    "asset": "database-01",
+    "cvss": 8.2,
+    "epss": 0.12,
+    "kev": false,
+    "exposure": "internal",
+    "criticality": 4,
+    "has_fix": true
+  }
+]
