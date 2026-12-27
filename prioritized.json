@@ -1,1 +1,1553 @@
-[{"cve":"CVE-2024-1777","asset":"api-gateway-02","cvss":2.9,"epss":0.71,"kev":false,"score":44.4,"priority":"P2","reasons":["Asset esposto su internet","Asset critico (5/5)","EPSS alto (71%)"],"assets_affected":1,"duplicates":0},{"cve":"CVE-2024-0001","asset":"api-gateway-01","cvss":1.8,"epss":0.87,"kev":false,"score":44.0,"priority":"P2","reasons":["Asset esposto su internet","Asset critico (5/5)","EPSS alto (87%)","Fix disponibile"],"assets_affected":1,"duplicates":0},{"cve":"CVE-2024-0002","asset":"employee-laptop-12","cvss":7.5,"epss":0.42,"kev":false,"score":43.0,"priority":"P2","reasons":["Fix disponibile"],"assets_affected":1,"duplicates":0},{"cve":"CVE-2024-0003","asset":"database-01","cvss":8.2,"epss":0.12,"kev":false,"score":39.6,"priority":"P2","reasons":["Asset critico (4/5)","Fix disponibile"],"assets_affected":1,"duplicates":0}]
+[
+  {
+    "asset": "host-006",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5880",
+    "cvss": 9.2,
+    "duplicates": 0,
+    "epss": 0.83,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "CVSS 9.2",
+      "EPSS alto (83%)",
+      "Fix disponibile"
+    ],
+    "score": 92.6
+  },
+  {
+    "asset": "host-094",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3556",
+    "cvss": 8.3,
+    "duplicates": 0,
+    "epss": 0.92,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "EPSS alto (92%)"
+    ],
+    "score": 90.0
+  },
+  {
+    "asset": "host-068",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3350",
+    "cvss": 9.4,
+    "duplicates": 0,
+    "epss": 0.76,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "CVSS 9.4",
+      "EPSS alto (76%)"
+    ],
+    "score": 89.1
+  },
+  {
+    "asset": "host-020",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4848",
+    "cvss": 9.3,
+    "duplicates": 0,
+    "epss": 0.63,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "CVSS 9.3",
+      "EPSS alto (63%)",
+      "Fix disponibile"
+    ],
+    "score": 88.0
+  },
+  {
+    "asset": "host-014",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4684",
+    "cvss": 8.9,
+    "duplicates": 0,
+    "epss": 0.76,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "EPSS alto (76%)"
+    ],
+    "score": 87.1
+  },
+  {
+    "asset": "host-092",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2535",
+    "cvss": 9.6,
+    "duplicates": 0,
+    "epss": 0.94,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset critico (4/5)",
+      "CVSS 9.6",
+      "EPSS alto (94%)"
+    ],
+    "score": 85.7
+  },
+  {
+    "asset": "host-041",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1034",
+    "cvss": 8.7,
+    "duplicates": 0,
+    "epss": 0.76,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "EPSS alto (76%)"
+    ],
+    "score": 83.8
+  },
+  {
+    "asset": "host-009",
+    "assets_affected": 1,
+    "cve": "CVE-2026-0572",
+    "cvss": 9.1,
+    "duplicates": 0,
+    "epss": 0.61,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "CVSS 9.1",
+      "EPSS alto (61%)",
+      "Fix disponibile"
+    ],
+    "score": 82.9
+  },
+  {
+    "asset": "host-009",
+    "assets_affected": 1,
+    "cve": "CVE-2026-7542",
+    "cvss": 8.0,
+    "duplicates": 0,
+    "epss": 0.68,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "EPSS alto (68%)"
+    ],
+    "score": 82.8
+  },
+  {
+    "asset": "host-043",
+    "assets_affected": 1,
+    "cve": "CVE-2026-0194",
+    "cvss": 9.9,
+    "duplicates": 0,
+    "epss": 0.4,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "CVSS 9.9",
+      "Fix disponibile"
+    ],
+    "score": 82.1
+  },
+  {
+    "asset": "host-063",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6157",
+    "cvss": 9.1,
+    "duplicates": 0,
+    "epss": 0.85,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "CVSS 9.1",
+      "EPSS alto (85%)"
+    ],
+    "score": 80.2
+  },
+  {
+    "asset": "host-010",
+    "assets_affected": 1,
+    "cve": "CVE-2026-0775",
+    "cvss": 6.7,
+    "duplicates": 0,
+    "epss": 0.69,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "EPSS alto (69%)"
+    ],
+    "score": 77.8
+  },
+  {
+    "asset": "host-013",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2479",
+    "cvss": 9.7,
+    "duplicates": 0,
+    "epss": 0.88,
+    "kev": false,
+    "priority": "P0",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "CVSS 9.7",
+      "EPSS alto (88%)",
+      "Fix disponibile"
+    ],
+    "score": 74.6
+  },
+  {
+    "asset": "host-082",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3860",
+    "cvss": 9.4,
+    "duplicates": 0,
+    "epss": 0.13,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "CVSS 9.4",
+      "Fix disponibile"
+    ],
+    "score": 74.6
+  },
+  {
+    "asset": "host-091",
+    "assets_affected": 1,
+    "cve": "CVE-2026-0934",
+    "cvss": 6.6,
+    "duplicates": 0,
+    "epss": 0.41,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "Fix disponibile"
+    ],
+    "score": 71.7
+  },
+  {
+    "asset": "host-081",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6299",
+    "cvss": 8.8,
+    "duplicates": 0,
+    "epss": 0.45,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset critico (4/5)"
+    ],
+    "score": 70.2
+  },
+  {
+    "asset": "host-018",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8901",
+    "cvss": 3.4,
+    "duplicates": 0,
+    "epss": 0.85,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "EPSS alto (85%)"
+    ],
+    "score": 67.4
+  },
+  {
+    "asset": "host-090",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9595",
+    "cvss": 5.9,
+    "duplicates": 0,
+    "epss": 0.44,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet"
+    ],
+    "score": 67.1
+  },
+  {
+    "asset": "host-015",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9525",
+    "cvss": 2.3,
+    "duplicates": 0,
+    "epss": 0.86,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "EPSS alto (86%)",
+      "Fix disponibile"
+    ],
+    "score": 65.7
+  },
+  {
+    "asset": "host-094",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5607",
+    "cvss": 5.0,
+    "duplicates": 0,
+    "epss": 0.4,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "Fix disponibile"
+    ],
+    "score": 63.8
+  },
+  {
+    "asset": "host-013",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9522",
+    "cvss": 4.9,
+    "duplicates": 0,
+    "epss": 0.53,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "EPSS alto (53%)",
+      "Fix disponibile"
+    ],
+    "score": 62.9
+  },
+  {
+    "asset": "host-095",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4420",
+    "cvss": 6.1,
+    "duplicates": 0,
+    "epss": 0.05,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "Fix disponibile"
+    ],
+    "score": 60.7
+  },
+  {
+    "asset": "host-075",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1239",
+    "cvss": 6.0,
+    "duplicates": 0,
+    "epss": 0.05,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet"
+    ],
+    "score": 57.8
+  },
+  {
+    "asset": "host-015",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3189",
+    "cvss": 5.9,
+    "duplicates": 0,
+    "epss": 0.03,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 56.9
+  },
+  {
+    "asset": "host-099",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9362",
+    "cvss": 5.2,
+    "duplicates": 0,
+    "epss": 0.12,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 55.1
+  },
+  {
+    "asset": "host-078",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8530",
+    "cvss": 3.5,
+    "duplicates": 0,
+    "epss": 0.38,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 54.8
+  },
+  {
+    "asset": "host-020",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3680",
+    "cvss": 1.7,
+    "duplicates": 0,
+    "epss": 0.19,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Asset critico (5/5)"
+    ],
+    "score": 46.6
+  },
+  {
+    "asset": "host-057",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6522",
+    "cvss": 1.7,
+    "duplicates": 0,
+    "epss": 0.39,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet"
+    ],
+    "score": 46.6
+  },
+  {
+    "asset": "host-074",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1696",
+    "cvss": 3.3,
+    "duplicates": 0,
+    "epss": 0.01,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet"
+    ],
+    "score": 46.0
+  },
+  {
+    "asset": "host-040",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5521",
+    "cvss": 0.6,
+    "duplicates": 0,
+    "epss": 0.44,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet"
+    ],
+    "score": 43.4
+  },
+  {
+    "asset": "host-067",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4465",
+    "cvss": 0.9,
+    "duplicates": 0,
+    "epss": 0.31,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 42.6
+  },
+  {
+    "asset": "host-023",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4264",
+    "cvss": 0.8,
+    "duplicates": 0,
+    "epss": 0.14,
+    "kev": true,
+    "priority": "P0",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 38.0
+  },
+  {
+    "asset": "host-095",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5113",
+    "cvss": 8.8,
+    "duplicates": 0,
+    "epss": 0.42,
+    "kev": true,
+    "priority": "P1",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Fix disponibile"
+    ],
+    "score": 68.2
+  },
+  {
+    "asset": "host-098",
+    "assets_affected": 1,
+    "cve": "CVE-2026-7992",
+    "cvss": 9.3,
+    "duplicates": 0,
+    "epss": 0.64,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "CVSS 9.3",
+      "EPSS alto (64%)"
+    ],
+    "score": 68.2
+  },
+  {
+    "asset": "host-003",
+    "assets_affected": 1,
+    "cve": "CVE-2026-0574",
+    "cvss": 8.6,
+    "duplicates": 0,
+    "epss": 0.61,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "EPSS alto (61%)",
+      "Fix disponibile"
+    ],
+    "score": 63.4
+  },
+  {
+    "asset": "host-070",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3027",
+    "cvss": 6.8,
+    "duplicates": 0,
+    "epss": 0.64,
+    "kev": true,
+    "priority": "P1",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "EPSS alto (64%)",
+      "Fix disponibile"
+    ],
+    "score": 63.2
+  },
+  {
+    "asset": "host-007",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3651",
+    "cvss": 6.0,
+    "duplicates": 0,
+    "epss": 0.95,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "EPSS alto (95%)"
+    ],
+    "score": 62.8
+  },
+  {
+    "asset": "host-095",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8597",
+    "cvss": 9.5,
+    "duplicates": 0,
+    "epss": 0.85,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "CVSS 9.5",
+      "EPSS alto (85%)"
+    ],
+    "score": 60.5
+  },
+  {
+    "asset": "host-045",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4570",
+    "cvss": 6.6,
+    "duplicates": 0,
+    "epss": 0.96,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "EPSS alto (96%)"
+    ],
+    "score": 60.4
+  },
+  {
+    "asset": "host-035",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2843",
+    "cvss": 9.1,
+    "duplicates": 0,
+    "epss": 0.29,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "CVSS 9.1",
+      "Fix disponibile"
+    ],
+    "score": 58.7
+  },
+  {
+    "asset": "host-010",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8839",
+    "cvss": 10.0,
+    "duplicates": 0,
+    "epss": 0.18,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "CVSS 10.0",
+      "Fix disponibile"
+    ],
+    "score": 58.3
+  },
+  {
+    "asset": "host-085",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1541",
+    "cvss": 3.6,
+    "duplicates": 0,
+    "epss": 0.83,
+    "kev": true,
+    "priority": "P1",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "EPSS alto (83%)"
+    ],
+    "score": 57.7
+  },
+  {
+    "asset": "host-032",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9223",
+    "cvss": 6.5,
+    "duplicates": 0,
+    "epss": 0.74,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "EPSS alto (74%)",
+      "Fix disponibile"
+    ],
+    "score": 57.0
+  },
+  {
+    "asset": "host-080",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2221",
+    "cvss": 9.2,
+    "duplicates": 0,
+    "epss": 0.66,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "CVSS 9.2",
+      "EPSS alto (66%)",
+      "Fix disponibile"
+    ],
+    "score": 55.8
+  },
+  {
+    "asset": "host-054",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8449",
+    "cvss": 9.4,
+    "duplicates": 0,
+    "epss": 0.27,
+    "kev": false,
+    "priority": "P1",
+    "reasons": [
+      "Asset esposto su internet",
+      "CVSS 9.4",
+      "Fix disponibile"
+    ],
+    "score": 55.6
+  },
+  {
+    "asset": "host-053",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6932",
+    "cvss": 5.5,
+    "duplicates": 0,
+    "epss": 0.43,
+    "kev": true,
+    "priority": "P1",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Fix disponibile"
+    ],
+    "score": 55.3
+  },
+  {
+    "asset": "host-007",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8907",
+    "cvss": 2.5,
+    "duplicates": 0,
+    "epss": 1.0,
+    "kev": true,
+    "priority": "P1",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "EPSS alto (100%)",
+      "Fix disponibile"
+    ],
+    "score": 55.0
+  },
+  {
+    "asset": "host-075",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3920",
+    "cvss": 5.9,
+    "duplicates": 0,
+    "epss": 0.29,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)"
+    ],
+    "score": 53.4
+  },
+  {
+    "asset": "host-050",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4780",
+    "cvss": 8.3,
+    "duplicates": 0,
+    "epss": 0.7,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "EPSS alto (70%)"
+    ],
+    "score": 52.0
+  },
+  {
+    "asset": "host-082",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2273",
+    "cvss": 5.7,
+    "duplicates": 0,
+    "epss": 0.99,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset critico (4/5)",
+      "EPSS alto (99%)",
+      "Fix disponibile"
+    ],
+    "score": 51.3
+  },
+  {
+    "asset": "host-068",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4160",
+    "cvss": 5.5,
+    "duplicates": 0,
+    "epss": 0.77,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "EPSS alto (77%)"
+    ],
+    "score": 51.3
+  },
+  {
+    "asset": "host-094",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1658",
+    "cvss": 5.7,
+    "duplicates": 0,
+    "epss": 0.58,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "EPSS alto (58%)"
+    ],
+    "score": 51.1
+  },
+  {
+    "asset": "host-003",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5533",
+    "cvss": 7.9,
+    "duplicates": 0,
+    "epss": 0.58,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset critico (5/5)",
+      "EPSS alto (58%)"
+    ],
+    "score": 51.1
+  },
+  {
+    "asset": "host-018",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9878",
+    "cvss": 9.7,
+    "duplicates": 0,
+    "epss": 0.01,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "CVSS 9.7"
+    ],
+    "score": 50.3
+  },
+  {
+    "asset": "host-066",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9172",
+    "cvss": 5.1,
+    "duplicates": 0,
+    "epss": 0.57,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "EPSS alto (57%)",
+      "Fix disponibile"
+    ],
+    "score": 48.4
+  },
+  {
+    "asset": "host-027",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6188",
+    "cvss": 6.1,
+    "duplicates": 0,
+    "epss": 0.08,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Fix disponibile"
+    ],
+    "score": 47.7
+  },
+  {
+    "asset": "host-029",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3487",
+    "cvss": 9.5,
+    "duplicates": 0,
+    "epss": 0.16,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset critico (5/5)",
+      "CVSS 9.5"
+    ],
+    "score": 47.0
+  },
+  {
+    "asset": "host-084",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6502",
+    "cvss": 4.5,
+    "duplicates": 0,
+    "epss": 0.16,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Asset critico (5/5)"
+    ],
+    "score": 47.0
+  },
+  {
+    "asset": "host-021",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4996",
+    "cvss": 4.4,
+    "duplicates": 0,
+    "epss": 0.2,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)"
+    ],
+    "score": 45.1
+  },
+  {
+    "asset": "host-069",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5230",
+    "cvss": 7.9,
+    "duplicates": 0,
+    "epss": 0.14,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 45.1
+  },
+  {
+    "asset": "host-036",
+    "assets_affected": 1,
+    "cve": "CVE-2026-7492",
+    "cvss": 4.4,
+    "duplicates": 0,
+    "epss": 0.99,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "EPSS alto (99%)"
+    ],
+    "score": 44.9
+  },
+  {
+    "asset": "host-020",
+    "assets_affected": 1,
+    "cve": "CVE-2026-7920",
+    "cvss": 5.5,
+    "duplicates": 0,
+    "epss": 0.45,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 44.5
+  },
+  {
+    "asset": "host-075",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6200",
+    "cvss": 6.0,
+    "duplicates": 0,
+    "epss": 0.76,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "EPSS alto (76%)"
+    ],
+    "score": 44.3
+  },
+  {
+    "asset": "host-040",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1106",
+    "cvss": 3.7,
+    "duplicates": 0,
+    "epss": 0.56,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "EPSS alto (56%)"
+    ],
+    "score": 43.8
+  },
+  {
+    "asset": "host-055",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5426",
+    "cvss": 4.4,
+    "duplicates": 0,
+    "epss": 0.18,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Fix disponibile"
+    ],
+    "score": 43.4
+  },
+  {
+    "asset": "host-085",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8758",
+    "cvss": 2.4,
+    "duplicates": 0,
+    "epss": 0.85,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "EPSS alto (85%)"
+    ],
+    "score": 43.4
+  },
+  {
+    "asset": "host-015",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6521",
+    "cvss": 7.1,
+    "duplicates": 0,
+    "epss": 0.35,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset critico (5/5)"
+    ],
+    "score": 42.2
+  },
+  {
+    "asset": "host-004",
+    "assets_affected": 1,
+    "cve": "CVE-2026-7203",
+    "cvss": 6.1,
+    "duplicates": 0,
+    "epss": 0.2,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet"
+    ],
+    "score": 40.7
+  },
+  {
+    "asset": "host-076",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4090",
+    "cvss": 0.1,
+    "duplicates": 0,
+    "epss": 0.73,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "EPSS alto (73%)",
+      "Fix disponibile"
+    ],
+    "score": 39.9
+  },
+  {
+    "asset": "host-035",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1583",
+    "cvss": 4.8,
+    "duplicates": 0,
+    "epss": 0.02,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)"
+    ],
+    "score": 39.7
+  },
+  {
+    "asset": "host-083",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4613",
+    "cvss": 6.0,
+    "duplicates": 0,
+    "epss": 0.12,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 38.3
+  },
+  {
+    "asset": "host-058",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8228",
+    "cvss": 3.1,
+    "duplicates": 0,
+    "epss": 0.23,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Fix disponibile"
+    ],
+    "score": 38.2
+  },
+  {
+    "asset": "host-018",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3856",
+    "cvss": 3.6,
+    "duplicates": 0,
+    "epss": 0.78,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset critico (4/5)",
+      "EPSS alto (78%)",
+      "Fix disponibile"
+    ],
+    "score": 37.7
+  },
+  {
+    "asset": "host-081",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2314",
+    "cvss": 4.2,
+    "duplicates": 0,
+    "epss": 0.33,
+    "kev": false,
+    "priority": "P2",
+    "reasons": [
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 37.6
+  },
+  {
+    "asset": "host-077",
+    "assets_affected": 1,
+    "cve": "CVE-2026-1639",
+    "cvss": 2.9,
+    "duplicates": 0,
+    "epss": 0.11,
+    "kev": true,
+    "priority": "P2",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Fix disponibile"
+    ],
+    "score": 35.6
+  },
+  {
+    "asset": "host-047",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2694",
+    "cvss": 0.7,
+    "duplicates": 0,
+    "epss": 0.43,
+    "kev": true,
+    "priority": "P3",
+    "reasons": [
+      "Sfruttata attivamente (KEV)"
+    ],
+    "score": 33.6
+  },
+  {
+    "asset": "host-090",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8837",
+    "cvss": 3.8,
+    "duplicates": 0,
+    "epss": 0.23,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet"
+    ],
+    "score": 32.2
+  },
+  {
+    "asset": "host-091",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2772",
+    "cvss": 3.1,
+    "duplicates": 0,
+    "epss": 0.74,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "EPSS alto (74%)",
+      "Fix disponibile"
+    ],
+    "score": 30.9
+  },
+  {
+    "asset": "host-080",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9064",
+    "cvss": 1.8,
+    "duplicates": 0,
+    "epss": 0.08,
+    "kev": true,
+    "priority": "P3",
+    "reasons": [
+      "Sfruttata attivamente (KEV)",
+      "Fix disponibile"
+    ],
+    "score": 30.5
+  },
+  {
+    "asset": "host-067",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6890",
+    "cvss": 6.6,
+    "duplicates": 0,
+    "epss": 0.16,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [],
+    "score": 30.4
+  },
+  {
+    "asset": "host-089",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5175",
+    "cvss": 1.6,
+    "duplicates": 0,
+    "epss": 0.3,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (5/5)"
+    ],
+    "score": 28.9
+  },
+  {
+    "asset": "host-040",
+    "assets_affected": 1,
+    "cve": "CVE-2026-7619",
+    "cvss": 0.9,
+    "duplicates": 0,
+    "epss": 0.91,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "EPSS alto (91%)",
+      "Fix disponibile"
+    ],
+    "score": 28.9
+  },
+  {
+    "asset": "host-011",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6633",
+    "cvss": 1.0,
+    "duplicates": 0,
+    "epss": 0.56,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet",
+      "EPSS alto (56%)",
+      "Fix disponibile"
+    ],
+    "score": 28.0
+  },
+  {
+    "asset": "host-099",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6841",
+    "cvss": 5.5,
+    "duplicates": 0,
+    "epss": 0.12,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Fix disponibile"
+    ],
+    "score": 27.5
+  },
+  {
+    "asset": "host-023",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5259",
+    "cvss": 3.6,
+    "duplicates": 0,
+    "epss": 0.02,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 27.4
+  },
+  {
+    "asset": "host-003",
+    "assets_affected": 1,
+    "cve": "CVE-2026-7513",
+    "cvss": 0.2,
+    "duplicates": 0,
+    "epss": 0.92,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "EPSS alto (92%)"
+    ],
+    "score": 26.3
+  },
+  {
+    "asset": "host-044",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4289",
+    "cvss": 5.9,
+    "duplicates": 0,
+    "epss": 0.01,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Fix disponibile"
+    ],
+    "score": 25.1
+  },
+  {
+    "asset": "host-044",
+    "assets_affected": 1,
+    "cve": "CVE-2026-2985",
+    "cvss": 2.0,
+    "duplicates": 0,
+    "epss": 0.22,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet",
+      "Fix disponibile"
+    ],
+    "score": 24.8
+  },
+  {
+    "asset": "host-016",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3136",
+    "cvss": 4.0,
+    "duplicates": 0,
+    "epss": 0.14,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset critico (5/5)"
+    ],
+    "score": 24.5
+  },
+  {
+    "asset": "host-033",
+    "assets_affected": 1,
+    "cve": "CVE-2026-3062",
+    "cvss": 0.6,
+    "duplicates": 0,
+    "epss": 0.68,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset critico (4/5)",
+      "EPSS alto (68%)"
+    ],
+    "score": 23.2
+  },
+  {
+    "asset": "host-018",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9793",
+    "cvss": 1.8,
+    "duplicates": 0,
+    "epss": 0.52,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "EPSS alto (52%)"
+    ],
+    "score": 22.7
+  },
+  {
+    "asset": "host-020",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4091",
+    "cvss": 2.0,
+    "duplicates": 0,
+    "epss": 0.03,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (4/5)",
+      "Fix disponibile"
+    ],
+    "score": 22.5
+  },
+  {
+    "asset": "host-023",
+    "assets_affected": 1,
+    "cve": "CVE-2026-8626",
+    "cvss": 1.0,
+    "duplicates": 0,
+    "epss": 0.64,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "EPSS alto (64%)",
+      "Fix disponibile"
+    ],
+    "score": 22.5
+  },
+  {
+    "asset": "host-001",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9126",
+    "cvss": 1.2,
+    "duplicates": 0,
+    "epss": 0.15,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (4/5)"
+    ],
+    "score": 22.3
+  },
+  {
+    "asset": "host-099",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4892",
+    "cvss": 1.4,
+    "duplicates": 0,
+    "epss": 0.56,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "EPSS alto (56%)"
+    ],
+    "score": 22.1
+  },
+  {
+    "asset": "host-047",
+    "assets_affected": 1,
+    "cve": "CVE-2026-5281",
+    "cvss": 4.6,
+    "duplicates": 0,
+    "epss": 0.14,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Fix disponibile"
+    ],
+    "score": 21.9
+  },
+  {
+    "asset": "host-035",
+    "assets_affected": 1,
+    "cve": "CVE-2026-9179",
+    "cvss": 0.0,
+    "duplicates": 0,
+    "epss": 0.25,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet",
+      "Asset critico (5/5)",
+      "Fix disponibile"
+    ],
+    "score": 21.3
+  },
+  {
+    "asset": "host-087",
+    "assets_affected": 1,
+    "cve": "CVE-2026-6350",
+    "cvss": 1.3,
+    "duplicates": 0,
+    "epss": 0.07,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet"
+    ],
+    "score": 19.5
+  },
+  {
+    "asset": "host-049",
+    "assets_affected": 1,
+    "cve": "CVE-2026-0224",
+    "cvss": 1.6,
+    "duplicates": 0,
+    "epss": 0.12,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet"
+    ],
+    "score": 19.4
+  },
+  {
+    "asset": "host-058",
+    "assets_affected": 1,
+    "cve": "CVE-2026-4735",
+    "cvss": 0.5,
+    "duplicates": 0,
+    "epss": 0.12,
+    "kev": false,
+    "priority": "P3",
+    "reasons": [
+      "Asset esposto su internet"
+    ],
+    "score": 16.3
+  }
+]
